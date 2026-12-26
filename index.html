@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Silver Point Collections | 925 Silver Jewellery</title>
+<style>
+:root{--black:#090909;--panel:#121212;--silver:#d8d8d8;--muted:#a5a5a5;--line:#303030;--white:#f7f7f7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.topline{padding:9px 16px;text-align:center;background:#e8e8e8;color:#111;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:Georgia,serif;letter-spacing:2px;font-size:19px}.brand small{display:block;font:9px Arial;letter-spacing:4px;color:var(--muted);margin-top:3px}
+.navlinks{display:flex;gap:25px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#ddd}.navlinks a:hover{color:white}
+.navright{display:flex;gap:10px;align-items:center}.iconbtn,.menuBtn{background:none;color:white;border:1px solid var(--line);padding:9px 12px;border-radius:30px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.03fr .97fr;max-width:1320px;margin:auto;background:#101010}
+.heroText{padding:90px clamp(28px,7vw,100px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#bdbdbd}
+h1{font:normal clamp(42px,6vw,76px)/1.04 Georgia,serif;margin:22px 0 18px;letter-spacing:-1px}
+.heroText p{max-width:410px;color:#b7b7b7;font-size:14px;margin:0 0 30px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid #eee;background:#eee;color:#111;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;transition:.2s}
+.btn:hover{background:transparent;color:#fff}.btn.outline{background:transparent;color:#fff;border-color:#777}.btn.outline:hover{background:#eee;color:#111}
+.heroImage{min-height:450px;background:linear-gradient(0deg,rgba(0,0,0,.18),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1400&q=85') center/cover}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);max-width:1180px;margin:auto;padding:22px 10px;text-align:center}
+.trust div{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#c9c9c9}.trust div+div{border-left:1px solid var(--line)}
+section{max-width:1180px;margin:auto;padding:78px 22px}.sectionHead{text-align:center;margin-bottom:34px}.sectionHead .eyebrow{color:#aaa}.sectionHead h2{font:normal clamp(30px,4vw,43px) Georgia,serif;margin:12px 0}.sectionHead p{color:var(--muted);font-size:13px;margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.category{position:relative;min-height:255px;overflow:hidden;background:#1a1a1a}
+.category img{width:100%;height:100%;min-height:255px;object-fit:cover;filter:brightness(.75);transition:transform .5s}.category:hover img{transform:scale(1.05)}
+.category span{position:absolute;bottom:18px;left:18px;font:24px Georgia,serif}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{background:var(--panel);border:1px solid #242424}
+.product img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#202020}
+.productInfo{padding:15px}.productInfo h3{font:18px Georgia,serif;font-weight:normal;margin:0 0 5px}.meta{font-size:10px;color:#aaa;letter-spacing:1px;text-transform:uppercase}.price{margin:10px 0 13px;font-size:14px}
+.productActions{display:flex;gap:7px}.smallBtn{flex:1;padding:10px 6px;background:transparent;color:white;border:1px solid #666;font-size:9px;letter-spacing:1px;text-transform:uppercase}.smallBtn.primary{background:#eee;color:#111;border-color:#eee}
+.story{background:#151515;display:grid;grid-template-columns:1fr 1fr;align-items:center;max-width:none;padding:0}
+.story img{width:100%;height:400px;object-fit:cover}.storyCopy{padding:50px clamp(25px,7vw,100px)}.storyCopy h2{font:normal 40px Georgia,serif;margin:12px 0}.storyCopy p{font-size:13px;color:#b9b9b9;max-width:440px}
+.cta{background:#e8e8e8;color:#111;text-align:center;padding:55px 20px}.cta h2{font:normal 36px Georgia,serif;margin:0 0 8px}.cta p{font-size:13px;color:#444;margin:0 0 22px}.cta .btn{background:#111;color:#fff;border-color:#111}
+footer{padding:45px 22px 25px;border-top:1px solid var(--line)}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot p,.foot a{font-size:12px;color:#aaa}.footlinks{display:flex;gap:18px;flex-wrap:wrap}.copyright{max-width:1180px;margin:28px auto 0;border-top:1px solid var(--line);padding-top:18px;color:#777;font-size:10px;letter-spacing:1px}
+.cartPanel{position:fixed;inset:0 0 0 auto;width:min(390px,100%);background:#111;z-index:30;padding:24px;transform:translateX(105%);transition:.25s;border-left:1px solid #444;overflow:auto}.cartPanel.open{transform:translateX(0)}.cartHead{display:flex;justify-content:space-between;align-items:center}.cartHead h2{font:26px Georgia,serif}.close{background:none;border:0;color:white;font-size:25px}.cartItem{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #333;font-size:13px}.cartTotal{display:flex;justify-content:space-between;margin:22px 0;font-size:16px}.checkoutNote{font-size:11px;color:#aaa;line-height:1.6}.overlay{position:fixed;inset:0;background:#0009;z-index:25;display:none}.overlay.show{display:block}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr}.heroText{padding:65px 26px}.heroImage{min-height:330px;grid-row:1}.trust{padding:18px 3px}.trust div{font-size:8px;letter-spacing:1px}.categories,.products{grid-template-columns:repeat(2,1fr);gap:10px}.category,.category img{min-height:205px}.story{grid-template-columns:1fr}.story img{height:280px}.storyCopy{padding:40px 25px}section{padding:58px 16px}}
+@media(max-width:420px){.brand{font-size:16px}.nav{padding:14px}.iconbtn{padding:8px}.productInfo{padding:11px}.smallBtn{font-size:8px}.category span{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="topline">Timeless style · 925 sterling silver · Made to be treasured</div>
+<header><nav class="nav">
+  <a class="brand" href="#">SILVER POINT<small>COLLECTIONS</small></a>
+  <div class="navlinks"><a href="#shop">Shop</a><a href="#categories">Collections</a><a href="#about">Our story</a><a href="#contact">Contact</a></div>
+  <div class="navright"><button class="iconbtn" onclick="toggleCart()">Bag <span id="cartCount">0</span></button><button class="menuBtn" onclick="document.querySelector('#shop').scrollIntoView()">Shop</button></div>
+</nav></header>
+<main>
+<div class="hero">
+  <div class="heroText"><div class="eyebrow">The art of silver</div><h1>Made to shine.<br>Made for you.</h1><p>Discover thoughtfully selected 925 sterling silver jewellery, from everyday essentials to meaningful statement pieces.</p><div class="actions"><a class="btn" href="#shop">Shop collection</a><a class="btn outline" href="#about">Discover our story</a></div></div>
+  <div class="heroImage" role="img" aria-label="Silver jewellery editorial photograph"></div>
+</div>
+<div class="trust"><div>925 sterling silver</div><div>Thoughtful designs</div><div>Orders & enquiries welcome</div></div>
+<section id="categories"><div class="sectionHead"><div class="eyebrow">Find your signature</div><h2>Explore the collections</h2><p>Pieces to mark a moment, or simply make every day special.</p></div>
+<div class="categories">
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Silver rings"><span>Rings</span></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Silver bracelets"><span>Bracelets</span></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Silver necklaces"><span>Lockets & chains</span></a>
+<a class="category" href="#shop"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80" alt="Silver jewellery"><span>New arrivals</span></a>
+</div></section>
+<section id="shop"><div class="sectionHead"><div class="eyebrow">Curated for you</div><h2>Featured pieces</h2><p>Replace these sample items with your real designs, prices and product photos.</p></div>
+<div class="products" id="products">
+<article class="product"><img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Classic silver ring"><div class="productInfo"><div class="meta">925 silver · Ring</div><h3>Classic Silver Ring</h3><div class="price">£— <span class="meta">Add your price</span></div><div class="productActions"><button class="smallBtn primary" onclick="addToCart('Classic Silver Ring')">Add to bag</button><button class="smallBtn" onclick="orderWhatsApp('Classic Silver Ring')">WhatsApp</button></div></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Silver bracelet"><div class="productInfo"><div class="meta">925 silver · Bracelet</div><h3>Signature Bracelet</h3><div class="price">£— <span class="meta">Add your price</span></div><div class="productActions"><button class="smallBtn primary" onclick="addToCart('Signature Bracelet')">Add to bag</button><button class="smallBtn" onclick="orderWhatsApp('Signature Bracelet')">WhatsApp</button></div></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80" alt="Silver pendant necklace"><div class="productInfo"><div class="meta">925 silver · Locket</div><h3>Everyday Locket</h3><div class="price">£— <span class="meta">Add your price</span></div><div class="productActions"><button class="smallBtn primary" onclick="addToCart('Everyday Locket')">Add to bag</button><button class="smallBtn" onclick="orderWhatsApp('Everyday Locket')">WhatsApp</button></div></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80" alt="Silver chain"><div class="productInfo"><div class="meta">925 silver · Chain</div><h3>Minimal Silver Chain</h3><div class="price">£— <span class="meta">Add your price</span></div><div class="productActions"><button class="smallBtn primary" onclick="addToCart('Minimal Silver Chain')">Add to bag</button><button class="smallBtn" onclick="orderWhatsApp('Minimal Silver Chain')">WhatsApp</button></div></div></article>
+</div></section>
+<section class="story" id="about"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1100&q=85" alt="Elegant silver jewellery display"><div class="storyCopy"><div class="eyebrow">Silver Point Collections</div><h2>Details that mean something.</h2><p>We believe jewellery is more than an accessory. It can carry a memory, express your style and become part of your story. Explore our 925 silver collection and find a piece that feels like you.</p><a class="btn outline" href="#shop">Explore pieces</a></div></section>
+<div class="cta" id="contact"><h2>Looking for something special?</h2><p>Ask us about designs, custom requests, availability and delivery.</p><a class="btn" href="#" onclick="orderWhatsApp('General enquiry');return false">Chat on WhatsApp</a></div>
+</main>
+<footer><div class="foot"><div><a class="brand" href="#">SILVER POINT<small>COLLECTIONS</small></a><p>925 silver jewellery, thoughtfully chosen.</p></div><div class="footlinks"><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#" onclick="orderWhatsApp('General enquiry');return false">WhatsApp</a></div></div><div class="copyright">© <span id="year"></span> SILVER POINT COLLECTIONS · PLEASE CONFIRM PRODUCT DETAILS AND PRICES BEFORE ORDERING.</div></footer>
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+<aside class="cartPanel" id="cart"><div class="cartHead"><h2>Your bag</h2><button class="close" onclick="toggleCart()">×</button></div><div id="cartItems"><p class="checkoutNote">Your bag is currently empty.</p></div><div class="cartTotal"><strong>Subtotal</strong><strong id="subtotal">£0.00</strong></div><p class="checkoutNote">Demo checkout: no payment is collected on this preview. Connect a trusted payment provider and configure delivery, tax and order policies before accepting online payments.</p><button class="btn" style="width:100%" onclick="checkout()">Continue to checkout</button><p class="checkoutNote">You can also place an order through WhatsApp.</p></aside>
+<script>
+const WHATSAPP_NUMBER = "YOUR_WHATSAPP_NUMBER"; // Replace with country code + number, digits only.
+const cart = [];
+function orderWhatsApp(item){
+  if(WHATSAPP_NUMBER==="YOUR_WHATSAPP_NUMBER"){alert("Add your WhatsApp business number in the website settings first.");return;}
+  const msg=encodeURIComponent("Hello Silver Point Collections! I’m interested in: "+item+". Please share availability and details.");
+  window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg,"_blank");
+}
+function addToCart(name){cart.push({name,price:0});renderCart();document.getElementById('cartCount').textContent=cart.length;document.getElementById('cart').classList.add('open');document.getElementById('overlay').classList.add('show')}
+function renderCart(){
+ const el=document.getElementById('cartItems');
+ el.innerHTML=cart.length?cart.map((x,i)=>`<div class="cartItem"><span>${x.name}</span><button class="smallBtn" onclick="removeItem(${i})">Remove</button></div>`).join(''):'<p class="checkoutNote">Your bag is currently empty.</p>';
+ document.getElementById('subtotal').textContent='Price to be confirmed';
+}
+function removeItem(i){cart.splice(i,1);renderCart();document.getElementById('cartCount').textContent=cart.length}
+function toggleCart(){document.getElementById('cart').classList.toggle('open');document.getElementById('overlay').classList.toggle('show')}
+function checkout(){alert("This is a design preview, not a live checkout. Before launch, add product prices and connect a secure payment provider with help from a parent or guardian.");}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
